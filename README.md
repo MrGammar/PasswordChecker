@@ -17,7 +17,7 @@ A python security tool designed to validate password strength.
 
 - **Modular Programming:** Separation of logic from user interface
 - **Data Structures:** using Python 'sets' and 'list'
-- **tring Manipulation:** Using .lower(), .isupper(), .isdigit(), and .join()
+- **String Manipulation:** Using .lower(), .isupper(), .isdigit(), and .join()
 - **Clean Code**
 
 ## How To Run
